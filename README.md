@@ -1,0 +1,2 @@
+# discordtoolgen
+makes discord accounts
